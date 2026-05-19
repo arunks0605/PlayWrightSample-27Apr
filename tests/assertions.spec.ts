@@ -6,7 +6,7 @@ test ('Assertion test', async({page})=>{
     await expect(page).toHaveTitle(/Testing/)
     await expect(page).not.toHaveTitle(/Playwright/)
 
-    await expect.soft(page.locator('h6')).toBeVisible()
+    await expect(page.locator('h6')).toBeVisible()
     const pageHeader = page.locator('h1')
     await expect(pageHeader).toBeVisible()
     console.log('Page header text', await pageHeader.textContent())

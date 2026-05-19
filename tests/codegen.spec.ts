@@ -1,0 +1,30 @@
+import { test, expect } from '@playwright/test';
+
+test('test', async ({ page }) => {
+  await page.goto('https://demo.playwright.dev/todomvc/#/');
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).fill('');
+  await page.locator('html').click();
+  await page.getByRole('heading', { name: 'todos' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).fill('learn playwright');
+  await expect(page.getByRole('textbox', { name: 'What needs to be done?' })).toBeVisible();
+  await page.getByRole('heading', { name: 'todos' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).fill('');
+  await page.locator('html').click();
+  await page.getByText('This is just a demo of TodoMVC for testing, not the real TodoMVC app. todos').click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).dblclick();
+  await page.getByRole('heading', { name: 'todos' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.locator('html').click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).fill('playplay');
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).click();
+  await page.locator('html').click();
+  await page.getByRole('textbox', { name: 'What needs to be done?' }).fill('learn playwright');
+  await expect(page.getByRole('textbox', { name: 'What needs to be done?' })).toHaveValue('learn playwright');
+});

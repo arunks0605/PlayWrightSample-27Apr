@@ -31,7 +31,7 @@ test.describe('Checkbox and radio button test', ()=>{
 })
 
 //test('sample radio button test',{tag: '@RegressionTest'}, async ({ page }) => {
-test.only('sample radio button test', async ({ page }) => {    
+test.only('sample radio button test phase1', async ({ page }) => {    
   const gender = page.getByLabel('Male', {exact: true})
   await expect(gender).not.toBeChecked()
   await gender.check()

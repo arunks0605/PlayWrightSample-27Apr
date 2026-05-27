@@ -1,0 +1,1 @@
+✅ TC10 Passed: User logged out successfully

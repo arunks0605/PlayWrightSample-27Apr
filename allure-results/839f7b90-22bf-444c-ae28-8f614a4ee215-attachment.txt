@@ -1,0 +1,1 @@
+✅ TC06 Passed: Empty password error displayed

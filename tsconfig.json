@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "strict": false,
+    "esModuleInterop": true,
+    "forceConsistentCasingInFileNames": true
+  },
+  "include": [
+    "pom/tests/**/*.ts",
+    "pom/pages/**/*.ts",
+    "pom/locators/**/*.ts",
+    "pom/data/**/*.ts"
+  ]
+}
